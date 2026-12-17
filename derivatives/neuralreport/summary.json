@@ -1,0 +1,11 @@
+{
+  "dataset_title": "cap32-ssvep \u2014 SSVEP calibration on a 32-channel dry-electrode cap",
+  "recording_hours": 0.2025,
+  "qc_passed": true,
+  "n_recordings": 4,
+  "modalities": [
+    "eeg"
+  ],
+  "sfreq": 250.0,
+  "duration_sec": 729.0
+}

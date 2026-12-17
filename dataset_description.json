@@ -1,0 +1,28 @@
+{
+  "Name": "cap32-ssvep \u2014 SSVEP calibration on a 32-channel dry-electrode cap",
+  "BIDSVersion": "1.9.0",
+  "DatasetType": "raw",
+  "Authors": [
+    "Twu31"
+  ],
+  "License": "CC-BY-4.0",
+  "SourceDatasets": [
+    {
+      "URL": "https://huggingface.co/datasets/Twu31/cap32-ssvep",
+      "Version": "1"
+    }
+  ],
+  "ReferencesAndLinks": [
+    "https://huggingface.co/datasets/Twu31/cap32-ssvep",
+    "https://github.com/twu3202/EEG_SSVEP_Drone"
+  ],
+  "HowToAcknowledge": "Please cite HF dataset hf:twu31/cap32-ssvep and link https://huggingface.co/datasets/Twu31/cap32-ssvep",
+  "GeneratedBy": [
+    {
+      "Name": "MNE-BIDS",
+      "Version": "0.21.0",
+      "CodeURL": "https://mne.tools/mne-bids/"
+    }
+  ],
+  "Version": "1.0.0"
+}

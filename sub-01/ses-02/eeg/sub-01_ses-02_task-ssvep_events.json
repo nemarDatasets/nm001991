@@ -1,0 +1,23 @@
+{
+  "onset": {
+    "Description": "Onset of SSVEP trial window"
+  },
+  "duration": {
+    "Description": "Duration of trial window"
+  },
+  "trial_type": {
+    "Description": "Target name (drone command)"
+  },
+  "frequency": {
+    "Description": "SSVEP flicker frequency in Hz"
+  },
+  "phase": {
+    "Description": "SSVEP flicker phase in rad"
+  },
+  "target_index": {
+    "Description": "Target index"
+  },
+  "stimulus_name": {
+    "Description": "Stimulus name matching trial_type"
+  }
+}

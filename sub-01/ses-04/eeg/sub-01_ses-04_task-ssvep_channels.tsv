@@ -1,0 +1,11 @@
+name	type	units	sampling_frequency	status
+P7	EEG	uV	250.0	good
+P3	EEG	uV	250.0	good
+PZ	EEG	uV	250.0	good
+P4	EEG	uV	250.0	good
+P8	EEG	uV	250.0	good
+PO3	EEG	uV	250.0	good
+PO4	EEG	uV	250.0	good
+O1	EEG	uV	250.0	good
+OZ	EEG	uV	250.0	good
+O2	EEG	uV	250.0	good
