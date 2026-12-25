@@ -1,43 +1,14 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "cap32-ssvep — SSVEP calibration on a 32-channel dry-electrode cap",
+  "description": "Steady-state visual evoked potential (SSVEP) calibration recordings from a single participant using a low-cost 32-channel dry-electrode cap (TI ADS1299, 250 Hz), collected for a drone-control project. The dataset contains four sessions of 10-channel posterior EEG recorded while the subject viewed flickering targets mapped to drone commands, at frequencies between 8 and 15.7 Hz. One session contains only zeros, and the source reports poor electrode seating and near-chance decoding.",
+  "methods_description": "The subject looked at flickering targets, each representing a drone command, with a 1.0 s cue, a flicker window of 2-3 s, and 0.5 s of rest. Ten channels (P7, P3, PZ, P4, P8, PO3, PO4, O1, OZ, O2) were stored at 250 Hz as raw, unfiltered microvolt values. Epoched trials were concatenated per session into BrainVision files, with events marking each trial start, target, frequency and phase.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Twu31": {}
   },
-  "title": "cap32-ssvep — SSVEP calibration on a 32-channel dry-electrode cap",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
-  "resource_type_general": "Dataset",
-  "modalities": [
-    "eeg"
-  ],
-  "resource_type_specific": "EEG Dataset",
-  "related_identifiers": [
-    {
-      "identifier": "https://github.com/nemarDatasets/nm001991",
-      "identifier_type": "URL",
-      "relation_type": "IsDescribedBy"
-    },
-    {
-      "identifier": "https://nemar.org/dataset/nm001991",
-      "identifier_type": "URL",
-      "relation_type": "IsDescribedBy"
-    }
-  ],
-  "sizes": [
-    "6.96 MB (9 files)"
-  ],
-  "formats": [
-    ".eeg",
-    ".html",
-    ".json",
-    ".md",
-    ".tsv",
-    ".vhdr",
-    ".vmrk"
-  ],
-  "description": "This dataset contains four steady-state visual evoked potential (SSVEP) calibration sessions from a single subject, recorded with a low-cost 32-channel dry-electrode cap (TI ADS1299, 250 Hz, WiFi/UDP) for a drone-control project. Only 10 posterior channels (P7, P3, PZ, P4, P8, PO3, PO4, O1, OZ, O2) were stored. Sessions comprise between 3 and 120 trials with up to 12 flicker targets in the 8.0-15.7 Hz range. Signals are raw, unfiltered and not re-referenced.",
-  "methods_description": "SSVEP calibration trials were recorded with a 32-channel dry-electrode cap using a TI ADS1299 amplifier at 250 Hz, streamed over WiFi/UDP, with 10 posterior channels stored. Trial windows were 2.0 or 3.0 s. Epoched trials were concatenated into continuous BrainVision files (IEEE_FLOAT_32) in raw microvolts, with events marking trial onset including target name, frequency and phase.",
   "keywords": [
     {
       "term": "EEG"
@@ -55,8 +26,39 @@
       "term": "drone control"
     },
     {
-      "term": "calibration"
+      "term": "Evoked Potentials, Visual",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D005074"
     }
   ],
-  "source_hash": "daae79b91cce17b3692a5a3443317137c057859b1286ee45b671ce7862b5ddc7"
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001991",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001991",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "sizes": [
+    "6.96 MB (9 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".html",
+    ".json",
+    ".md",
+    ".tsv",
+    ".vhdr",
+    ".vmrk"
+  ],
+  "source_hash": "003525fa9e6a2d78f10ff3f073a073519ce6504729d8c9b874983edcf044255b"
 }
