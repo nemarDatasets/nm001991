@@ -1,2 +1,5 @@
-1.0.0 2026-12-17
-  - Initial BIDS release from HF cap32-ssvep (4 sessions, 10 channels, 250Hz).
+1.0.1 2026-12-25
+	- Corrected the channel resolution in the four .vhdr headers; in 1.0.0 the signals read 1,000,000 times too large. The .eeg files are unchanged.
+	- Reported that every sample of ses-03 is zero in the source file and marked its channels bad.
+	- Described the recordings as epoched, pinned the source revision, removed an undocumented power line frequency, added the ethics disclosure and the license text, and rewrote the README.
+

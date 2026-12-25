@@ -2,14 +2,15 @@
   "TaskName": "ssvep",
   "TaskDescription": "SSVEP calibration for drone control (12/4/1 targets, 8-15.7Hz)",
   "SamplingFrequency": 250.0,
-  "PowerLineFrequency": 50,
+  "PowerLineFrequency": "n/a",
   "SoftwareFilters": "n/a",
-  "RecordingType": "continuous",
+  "RecordingType": "epoched",
   "EEGReference": "n/a",
   "EEGChannelCount": 10,
   "EOGChannelCount": 0,
   "ECGChannelCount": 0,
   "EMGChannelCount": 0,
   "MiscChannelCount": 0,
-  "TriggerChannelCount": 0
+  "TriggerChannelCount": 0,
+  "EpochLength": 3.0
 }

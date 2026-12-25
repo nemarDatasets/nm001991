@@ -1,11 +1,11 @@
-name	type	units	sampling_frequency	status
-P7	EEG	uV	250.0	good
-P3	EEG	uV	250.0	good
-PZ	EEG	uV	250.0	good
-P4	EEG	uV	250.0	good
-P8	EEG	uV	250.0	good
-PO3	EEG	uV	250.0	good
-PO4	EEG	uV	250.0	good
-O1	EEG	uV	250.0	good
-OZ	EEG	uV	250.0	good
-O2	EEG	uV	250.0	good
+name	type	units	sampling_frequency	status	status_description
+P7	EEG	uV	250.0	bad	All samples are zero in the source file
+P3	EEG	uV	250.0	bad	All samples are zero in the source file
+PZ	EEG	uV	250.0	bad	All samples are zero in the source file
+P4	EEG	uV	250.0	bad	All samples are zero in the source file
+P8	EEG	uV	250.0	bad	All samples are zero in the source file
+PO3	EEG	uV	250.0	bad	All samples are zero in the source file
+PO4	EEG	uV	250.0	bad	All samples are zero in the source file
+O1	EEG	uV	250.0	bad	All samples are zero in the source file
+OZ	EEG	uV	250.0	bad	All samples are zero in the source file
+O2	EEG	uV	250.0	bad	All samples are zero in the source file
