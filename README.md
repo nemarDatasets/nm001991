@@ -8,6 +8,10 @@ This EEG derivative contains all 303 flicker epochs from four steady-state visua
 
 Each of the four source NPZ files contributed one BrainVision recording. Session numbers follow the order of the source card's session table. The original archives, four companion JSON files and PDF analysis report remain at the source.
 
+## File layout
+
+The participant directory contains four session directories. Each session has a scans table and an EEG directory with BrainVision data (`.eeg`), header (`.vhdr`) and marker (`.vmrk`) files. Trial timing is in the events table. The marker files have no event entries. The channel tables describe the electrodes and their quality flags.
+
 ## Task and timing
 
 `task-ssvep` denotes calibration with flickering targets that represent drone commands. Each trial comprised a 1 s cue, a flicker window and 0.5 s of rest. The source saved only the flicker windows. The conversion joined them in trial order, so adjacent epochs are discontinuous. Event onsets refer to the joined signal. Each events table gives the command, target index, frequency and phase for each window.
@@ -32,6 +36,6 @@ Acquisition and deposited sampling rates are both nominally 250 Hz. The source d
 - The author reports a sample clock running 3235 ppm fast and poor dry-electrode contact over the occiput.
 - The [NeuralReport summary](derivatives/neuralreport/README.md) describes automated quality checks. The full check failed on the flat signal in ses-03. The detailed timeline report covers only ses-01, ses-02 and ses-04.
 
-## Ethics
+## Ethics statement
 
 The dataset card states, “Recordings are from a single consenting adult subject (the author).”
