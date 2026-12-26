@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "cap32-ssvep — SSVEP calibration on a 32-channel dry-electrode cap",
-  "description": "This derivative dataset contains 303 flicker epochs from four steady-state visual evoked potential (SSVEP) calibration sessions with a single participant. Ten posterior channels were recorded from a 32-channel dry-electrode cap, using flickering targets that represent drone commands. The recordings were converted to BIDS/BrainVision format, and one session (ses-03) contains only zeros and should be excluded from signal analyses.",
-  "methods_description": "Recordings were acquired with a 32-channel dry-electrode cap using Texas Instruments ADS1299 converters, streaming over WiFi via UDP at a nominal 250 Hz. Ten channels were saved (P7, P3, PZ, P4, P8, PO3, PO4, O1, OZ, O2). Each trial had a 1 s cue, a 2-3 s flicker window and 0.5 s rest, and only the flicker windows were saved and joined in trial order. Source NPZ files were converted to BrainVision with MNE-BIDS.",
+  "description": "This derivative dataset contains 303 flicker epochs from four steady-state visual evoked potential (SSVEP) calibration sessions recorded from a single participant with a 32-channel dry-electrode cap. Ten posterior channels were saved (P7, P3, PZ, P4, P8, PO3, PO4, O1, OZ, O2). Trials use flickering targets that represent drone commands. One session (ses-03) contains only zeros and should be excluded from signal analyses.",
+  "methods_description": "Recordings were acquired with a dry-electrode cap using Texas Instruments ADS1299 converters. Samples were transmitted over WiFi via UDP at a nominal 250 Hz. Each trial comprised a 1 s cue, a flicker window of 2 or 3 s, and 0.5 s of rest, and only the flicker windows were saved. The source NPZ files were converted to BrainVision format with MNE-BIDS, joining the flicker windows in trial order.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -58,5 +58,5 @@
     ".vhdr",
     ".vmrk"
   ],
-  "source_hash": "7363a72d8143cf5b855ab93dae9c5f1448969ac3bd40e00a109c746a16ebe572"
+  "source_hash": "58b2ffb0f0dcc781a3d964abbb1316f533f7fe28a2e525d8fc9dd6a20d3ec0a5"
 }
