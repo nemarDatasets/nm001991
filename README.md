@@ -36,7 +36,7 @@ The source trials are already epoched. They were joined in their original order 
 The PDF analysis report `docs/lowfreq_bias_report.pdf` (in Chinese) is available from the source.
 
 ## Ethics
-The source contains no ethics committee or IRB approval statement, so no approval is recorded in `EthicsApprovals`. The source states: "Recordings are from a single consenting adult subject (the author). No clinical or identifying information is included."
+The source states: "Recordings are from a single consenting adult subject (the author). No clinical or identifying information is included."
 
 ## Quality control
 `derivatives/neuralreport` holds an automated quality-control summary.
