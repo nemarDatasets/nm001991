@@ -1,6 +1,6 @@
 {
   "TaskName": "ssvep",
-  "TaskDescription": "SSVEP calibration for drone control (12/4/1 targets, 8-15.7Hz)",
+  "TaskDescription": "SSVEP calibration for drone control with 4 flicker targets.",
   "SamplingFrequency": 250.0,
   "PowerLineFrequency": "n/a",
   "SoftwareFilters": "n/a",
@@ -12,5 +12,7 @@
   "EMGChannelCount": 0,
   "MiscChannelCount": 0,
   "TriggerChannelCount": 0,
-  "EpochLength": 2.0
+  "EpochLength": 2.0,
+  "Manufacturer": "n/a",
+  "RecordingDuration": 120
 }

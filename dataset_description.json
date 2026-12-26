@@ -1,7 +1,7 @@
 {
   "Name": "cap32-ssvep — SSVEP calibration on a 32-channel dry-electrode cap",
   "BIDSVersion": "1.9.0",
-  "DatasetType": "raw",
+  "DatasetType": "derivative",
   "Authors": [
     "Twu31"
   ],
@@ -21,8 +21,9 @@
     {
       "Name": "MNE-BIDS",
       "Version": "0.21.0",
-      "CodeURL": "https://mne.tools/mne-bids/"
+      "CodeURL": "https://mne.tools/mne-bids/",
+      "Description": "Converted the source epochs to BrainVision and organized them by calibration session."
     }
   ],
-  "Version": "1.0.1"
+  "Version": "1.0.2"
 }

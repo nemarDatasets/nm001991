@@ -1,5 +1,12 @@
-1.0.1 2026-12-25
+1.0.2	2026-12-26
+	- Classified the epoched calibration data as a derivative of Twu31/cap32-ssvep at revision 8096d4bc410dee7b936ea2cfb4cb2016986f693d.
+	- Documented session durations, target counts, hardware and consent. Removed timestamps from the session table and restored the initial release entry.
+	- Recorded the full NeuralReport flatline failure and generated a separate timeline report for the three nonflat sessions.
+
+1.0.1	2026-12-25
 	- Corrected the channel resolution in the four .vhdr headers; in 1.0.0 the signals read 1,000,000 times too large. The .eeg files are unchanged.
 	- Reported that every sample of ses-03 is zero in the source file and marked its channels bad.
 	- Described the recordings as epoched, pinned the source revision, removed an undocumented power line frequency, added the ethics disclosure and the license text, and rewrote the README.
 
+1.0.0	2026-12-17
+	- Initial BIDS release from HF cap32-ssvep (4 sessions, 10 channels, 250Hz).

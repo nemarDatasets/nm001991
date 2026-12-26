@@ -1,10 +1,12 @@
 {
-  "Name": "cap32-ssvep \u2014 SSVEP calibration on a 32-channel dry-electrode cap",
-  "BIDSVersion": "1.9.0",
+  "Name": "NeuralReport Quality Control & Feasibility Report",
+  "BIDSVersion": "1.10.0",
   "DatasetType": "derivative",
   "GeneratedBy": [
     {
-      "Name": "NeuralReport"
+      "Name": "neuralreport",
+      "Version": "0.1.0",
+      "CodeURL": "https://github.com/facebookresearch/neuroai"
     }
   ]
 }

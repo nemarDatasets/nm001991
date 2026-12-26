@@ -1,42 +1,37 @@
 # cap32-ssvep — SSVEP calibration on a 32-channel dry-electrode cap
 
-Steady-state visual evoked potential (SSVEP) calibration recordings from one subject, made for a drone-control project with a low-cost 32-channel dry-electrode cap (TI ADS1299, 250 Hz, WiFi/UDP). The dataset has 1 participant, 4 sessions and 4 EEG recordings with 10 channels each, 0.2025 hours in total. One of the four recordings, ses-03, contains only zeros (see Known problems).
+This EEG derivative contains all 303 flicker epochs from four steady-state visual evoked potential (SSVEP) calibration sessions with one participant. The source saved 10 posterior channels from a 32-channel dry-electrode cap. The four recordings span 729 seconds (0.2025 hours), including 240 seconds of zeros in session 3.
 
 ## Source
-- URL: https://huggingface.co/datasets/Twu31/cap32-ssvep
-- Revision converted: 8096d4bc410dee7b936ea2cfb4cb2016986f693d. The source has no DOI.
-- Author as named by the source: Twu31
-- License: CC BY 4.0
-- Code and analysis by the author: https://github.com/twu3202/EEG_SSVEP_Drone
 
-## Task
-The subject looked at flickering targets, each standing for a drone command. The source gives the trial structure as a 1.0 s cue, the flicker window, then 0.5 s of rest. Only the flicker windows are in the source files.
+[Twu31/cap32-ssvep on Hugging Face](https://huggingface.co/datasets/Twu31/cap32-ssvep/tree/8096d4bc410dee7b936ea2cfb4cb2016986f693d), revision `8096d4bc410dee7b936ea2cfb4cb2016986f693d`, by Twu31. The source distributes the recordings under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). See the author's [drone-control project](https://github.com/twu3202/EEG_SSVEP_Drone) for code and analysis.
 
-| Session | Source file | Trials | Targets | Window (s) | Frequencies (Hz) |
-|---|---|---|---|---|---|
-| ses-01 | ssvep_20260725_150031 | 120 | 12 | 3.0 | 8.0 to 15.7 in steps of 0.7 |
-| ses-02 | ssvep_20260725_160927 | 3 | 1 | 3.0 | 8.0 |
-| ses-03 | ssvep_20260725_164720 | 120 | 12 | 2.0 | 8.0 to 15.7 in steps of 0.7 |
-| ses-04 | ssvep_20260725_171821 | 60 | 4 | 2.0 | 8.57, 10, 12, 15 |
+Each of the four source NPZ files contributed one BrainVision recording. Session numbers follow the order of the source card's session table. The original archives, four companion JSON files and PDF analysis report remain at the source.
 
-The source states that all four sessions were recorded on the same day.
+## Task and timing
 
-## Channels
-P7, P3, PZ, P4, P8, PO3, PO4, O1, OZ and O2. The cap has 32 electrodes, but the source stored only these 10. The source describes the signals as raw microvolts, unfiltered and not re-referenced. It does not state the reference electrode or the power line frequency.
+`task-ssvep` denotes calibration with flickering targets that represent drone commands. Each trial comprised a 1 s cue, a flicker window and 0.5 s of rest. The source saved only the flicker windows. The conversion joined them in trial order, so adjacent epochs are discontinuous. Event onsets refer to the joined signal. Each events table gives the command, target index, frequency and phase for each window.
 
-## Conversion
-The source trials are already epoched. They were joined in their original order into one BrainVision file per session, so **time is not continuous across trial boundaries**: the cue and rest periods between trials are missing. Values are stored as source microvolts times 10^7, and the resolution in each `.vhdr` header (0.0000001 µV) restores the original microvolt values. Version 1.0.0 had the wrong resolution, which made its signals read 1,000,000 times too large. Each row of `events.tsv` marks the start of one trial and gives its target name, flicker frequency and phase.
+| Session | Trials | Targets | Window (s) | Frequencies (Hz) |
+|---|---:|---:|---:|---|
+| ses-01 | 120 | 12 | 3 | 8.0 to 15.7 in steps of 0.7 |
+| ses-02 | 3 | 1 | 3 | 8.0 |
+| ses-03 | 120 | 12 | 2 | 8.0 to 15.7 in steps of 0.7 |
+| ses-04 | 60 | 4 | 2 | 8.57, 10, 12, 15 |
 
-## Known problems
-- **ses-03 has no signal.** Every sample is zero in the source file ssvep_20260725_164720.npz. The source page says the signal is present, but the published file does not contain it. The recording is kept so that the dataset matches the source, and its channels are marked `bad`.
-- In ses-01, 3 of 120 trials contain samples that the source reconstructed after lost network packets (at most 5.3 % of a trial).
-- The source reports that the cap's sample clock runs 3235 ppm fast, that dry electrodes over the occipital area seat poorly, and that decoding was only just above chance.
+## Acquisition and conversion
 
-## Not included
-The PDF analysis report `docs/lowfreq_bias_report.pdf` (in Chinese) is available from the source.
+The cap uses Texas Instruments ADS1299 converters and transmits samples over WiFi via UDP. The source identifies the converter but leaves the cap manufacturer, acquisition reference and power line frequency unspecified. The recorded channels are P7, P3, PZ, P4, P8, PO3, PO4, O1, OZ and O2.
+
+Acquisition and deposited sampling rates are both nominally 250 Hz. The source describes unfiltered microvolt values without re-referencing. BrainVision stores each value multiplied by 10⁷ with a header resolution of 0.0000001 µV per unit. Release 1.0.1 corrected a header error that made values in 1.0.0 read a million times too large.
+
+## Quality and limitations
+
+- **Exclude ses-03 from signal analyses.** Every sample in its source array is zero, despite the dataset card reporting signal. All ten channels are marked bad. The other three sessions total 489 seconds.
+- In ses-01, three trials include samples reconstructed after UDP packet loss. The largest reconstructed fraction is 5.33% of a trial.
+- The author reports a sample clock running 3235 ppm fast and poor dry-electrode contact over the occiput.
+- The [NeuralReport summary](derivatives/neuralreport/README.md) describes automated quality checks. The full check failed on the flat signal in ses-03. The detailed timeline report covers only ses-01, ses-02 and ses-04.
 
 ## Ethics
-The source states: "Recordings are from a single consenting adult subject (the author). No clinical or identifying information is included."
 
-## Quality control
-`derivatives/neuralreport` holds an automated quality-control summary.
+The dataset card states, “Recordings are from a single consenting adult subject (the author).”
