@@ -1,4 +1,4 @@
-onset	duration	trial_type	frequency	phase	target_index	stimulus_name
-0.000000	3.000000	forward	8.0	0.0	0	forward
-3.000000	3.000000	forward	8.0	0.0	0	forward
-6.000000	3.000000	forward	8.0	0.0	0	forward
+onset	duration	trial_type	frequency	phase	target_index	stimulus_name	reconstructed_fraction
+0.000000	3.000000	forward	8.0	0.0	0	forward	0.0
+3.000000	3.000000	forward	8.0	0.0	0	forward	0.0
+6.000000	3.000000	forward	8.0	0.0	0	forward	0.0

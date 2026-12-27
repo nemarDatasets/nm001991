@@ -25,5 +25,5 @@
       "Description": "Converted the source epochs to BrainVision and organized them by calibration session."
     }
   ],
-  "Version": "1.0.2"
+  "Version": "1.0.3"
 }

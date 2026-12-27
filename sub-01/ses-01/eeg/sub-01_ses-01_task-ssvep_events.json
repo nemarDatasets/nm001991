@@ -9,15 +9,20 @@
     "Description": "Target name (drone command)"
   },
   "frequency": {
-    "Description": "SSVEP flicker frequency in Hz"
+    "Description": "SSVEP flicker frequency in Hz",
+    "Units": "Hz"
   },
   "phase": {
-    "Description": "SSVEP flicker phase in rad"
+    "Description": "SSVEP flicker phase in rad",
+    "Units": "rad"
   },
   "target_index": {
-    "Description": "Target index"
+    "Description": "Zero-based index into the target list for this session."
   },
   "stimulus_name": {
     "Description": "Stimulus name matching trial_type"
+  },
+  "reconstructed_fraction": {
+    "Description": "Fraction of the flicker window reconstructed following UDP packet loss, from the source filled array. Zero indicates no reported reconstruction and does not establish signal quality."
   }
 }

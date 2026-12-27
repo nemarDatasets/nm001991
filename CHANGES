@@ -1,3 +1,7 @@
+1.0.3	2026-12-27
+	- Added the source reconstruction fraction to all 303 events and documented target indexing, units and display latency.
+	- Linked the author’s licensing terms for the recordings and code.
+
 1.0.2	2026-12-26
 	- Classified the epoched calibration data as a derivative of Twu31/cap32-ssvep at revision 8096d4bc410dee7b936ea2cfb4cb2016986f693d.
 	- Documented session durations, target counts, hardware and consent. Removed timestamps from the session table and restored the initial release entry.
