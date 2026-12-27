@@ -34,7 +34,6 @@ Acquisition and deposited sampling rates are both nominally 250 Hz. The source d
 - **Exclude ses-03 from signal analyses.** Every sample in its source array is zero, despite the dataset card reporting signal. All ten channels are marked bad. The other three sessions total 489 seconds.
 - Use the events column `reconstructed_fraction` to identify trials affected by UDP packet loss. It preserves the source `filled` fraction for every trial. Three trials in ses-01 have nonzero values (up to 5.33%). A value of zero in ses-03 does not imply usable data.
 - The author reports a sample clock running 3235 ppm fast and poor dry-electrode contact over the occiput.
-- The [NeuralReport summary](derivatives/neuralreport/README.md) describes automated quality checks. The full check failed on the flat signal in ses-03. The detailed timeline report covers only ses-01, ses-02 and ses-04.
 
 ## Ethics statement
 

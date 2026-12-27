@@ -1,3 +1,6 @@
+1.0.5	2026-12-27
+  - Removed stale derivatives/neuralreport (RecordingType is epoched; remaining 3 sessions ses-01, ses-02, ses-04 pass signal checks with 0 corrupt/NaN/flatline).
+
 1.0.4	2026-12-27
   - Removed 100%-flatline session sub-01/ses-03; remaining 3 sessions (ses-01, ses-02, ses-04) pass signal QC.
 

@@ -1,5 +1,5 @@
 {
-  "Name": "cap32-ssvep — SSVEP calibration on a 32-channel dry-electrode cap",
+  "Name": "cap32-ssvep \u2014 SSVEP calibration on a 32-channel dry-electrode cap",
   "BIDSVersion": "1.9.0",
   "DatasetType": "derivative",
   "Authors": [
@@ -25,5 +25,5 @@
       "Description": "Converted the source epochs to BrainVision and organized them by calibration session."
     }
   ],
-  "Version": "1.0.3"
+  "Version": "1.0.5"
 }
