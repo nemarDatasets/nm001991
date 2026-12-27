@@ -1,3 +1,6 @@
+1.0.4	2026-12-27
+  - Removed 100%-flatline session sub-01/ses-03; remaining 3 sessions (ses-01, ses-02, ses-04) pass signal QC.
+
 1.0.3	2026-12-27
 	- Added the source reconstruction fraction to all 303 events and documented target indexing, units and display latency.
 	- Linked the author’s licensing terms for the recordings and code.
