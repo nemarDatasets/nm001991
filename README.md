@@ -39,3 +39,7 @@ Acquisition and deposited sampling rates are both nominally 250 Hz. The source d
 ## Ethics statement
 
 The dataset card states, “Recordings are from a single consenting adult subject (the author).”
+
+## QC Note
+
+Automated signal quality checking detected that `sub-01/ses-03/eeg/sub-01_ses-03_task-ssvep_eeg.vhdr` (1 of 4 recordings in the dataset) is 100% flatline (constant signal). It is retained as released from the upstream HuggingFace repository (`Twu31/cap32-ssvep`) for provenance completeness.
