@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "cap32-ssvep — SSVEP calibration on a 32-channel dry-electrode cap",
-  "description": "This BIDS derivative contains 303 flicker epochs from four steady-state visual evoked potential (SSVEP) calibration sessions recorded from a single participant with a 32-channel dry-electrode cap. Ten posterior channels were saved at 250 Hz while flickering targets representing drone commands were presented at frequencies between 8 and 15.7 Hz. One session (ses-03) contains only zeros and should be excluded from signal analyses. Trial-level flags mark epochs affected by UDP packet loss.",
-  "methods_description": "Data were acquired with a dry-electrode cap using Texas Instruments ADS1299 converters, transmitting samples over WiFi via UDP at a nominal 250 Hz. Ten channels were recorded (P7, P3, PZ, P4, P8, PO3, PO4, O1, OZ, O2). Each trial consisted of a 1 s cue, a flicker window of 2-3 s and 0.5 s of rest. Only the flicker windows were saved and were concatenated in trial order. The source NPZ files were converted to BrainVision format with MNE-BIDS.",
+  "description": "This derivative dataset contains 303 flicker epochs from four steady-state visual evoked potential (SSVEP) calibration sessions recorded from a single participant with a 32-channel dry-electrode cap. Ten posterior channels were saved at 250 Hz while flickering targets representing drone commands were presented at frequencies between 8 and 15.7 Hz. Data were converted to BrainVision format with BIDS organization. One session (ses-03) contains only zeros and should be excluded from signal analyses.",
+  "methods_description": "Recordings used a dry-electrode cap with Texas Instruments ADS1299 converters, streaming samples over WiFi via UDP at a nominal 250 Hz. Ten posterior channels (P7, P3, PZ, P4, P8, PO3, PO4, O1, OZ, O2) were saved as unfiltered microvolt values. Each trial had a 1 s cue, a flicker window of 2-3 s and 0.5 s of rest, and only the flicker windows were saved and joined in trial order. Source NPZ files were converted to BrainVision with MNE-BIDS.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -53,12 +53,11 @@
   ],
   "formats": [
     ".eeg",
-    ".html",
     ".json",
     ".md",
     ".tsv",
     ".vhdr",
     ".vmrk"
   ],
-  "source_hash": "1846866dfb90fc69b20069da2c925ec064a307f1f73a0d5f7e139bf2863dd93b"
+  "source_hash": "dbb18bf5839e1324c565c64d7d3a50909499d59e27f0be3a8e0d9c7252becc97"
 }
