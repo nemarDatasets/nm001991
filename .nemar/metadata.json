@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "cap32-ssvep — SSVEP calibration on a 32-channel dry-electrode cap",
-  "description": "This derivative dataset contains 183 steady-state visual evoked potential (SSVEP) calibration epochs from three sessions with a single participant, recorded using a 32-channel dry-electrode EEG cap. Ten posterior channels were saved while the participant viewed flickering targets representing drone commands at frequencies between 8 and 15.7 Hz. The recordings total 489 seconds and were converted to BrainVision format in BIDS, with a fully flatline session removed.",
-  "methods_description": "EEG was acquired with a dry-electrode cap using Texas Instruments ADS1299 converters, streaming samples over WiFi via UDP at a nominal 250 Hz. Ten posterior channels (P7, P3, PZ, P4, P8, PO3, PO4, O1, OZ, O2) were recorded without filtering or re-referencing. Each trial had a 1 s cue, a 2-3 s flicker window and 0.5 s rest, and only the flicker windows were saved and concatenated in trial order.",
+  "description": "This derivative dataset contains 183 flicker epochs from three steady-state visual evoked potential (SSVEP) calibration sessions recorded from a single participant with a 32-channel dry-electrode cap. Ten posterior channels were saved at 250 Hz while the participant viewed flickering targets representing drone commands. The data were converted to BIDS/BrainVision format from a Hugging Face source and total 489 seconds. One fully flatline session was removed.",
+  "methods_description": "Recordings used a dry-electrode cap with Texas Instruments ADS1299 converters, streaming samples over WiFi via UDP at a nominal 250 Hz. Ten posterior channels (P7, P3, PZ, P4, P8, PO3, PO4, O1, OZ, O2) were saved. Each trial had a 1 s cue, a flicker window of 2-3 s and 0.5 s rest, and only the flicker windows were saved and joined in trial order. Targets covered 1 to 12 frequencies between 8 and 15.7 Hz.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -17,6 +17,9 @@
       "term": "SSVEP"
     },
     {
+      "term": "steady-state visual evoked potentials"
+    },
+    {
       "term": "dry electrodes"
     },
     {
@@ -26,9 +29,6 @@
       "term": "Evoked Potentials, Visual",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D005074"
-    },
-    {
-      "term": "drone control"
     }
   ],
   "related_identifiers": [
@@ -59,5 +59,5 @@
     ".vhdr",
     ".vmrk"
   ],
-  "source_hash": "f908e658691795b9cb20bdc998ed7d549289b5d0668378ba4d326722a4fb0087"
+  "source_hash": "a1d8526b7216da2278fab55bd375d8f61031928a45d765d0be9739cb6e7ce271"
 }
