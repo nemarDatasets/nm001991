@@ -1,3 +1,6 @@
+1.0.7	2026-12-29
+  - README: the ethics statement says why no committee approval is claimed.
+
 1.0.6	2026-12-27
   - Updated README.md in place to reflect the 3 retained sessions (ses-01, ses-02, ses-04; 183 epochs, 489 s / 0.1358 h) after removing 100%-flatline ses-03 in 1.0.4, and expanded Authors from handle 'Twu31' to 'Tianyao Wu' (per linked GitHub profile https://github.com/twu3202) synced to .nemar/metadata.json.
 

@@ -38,6 +38,8 @@ Acquisition and deposited sampling rates are both nominally 250 Hz. The source d
 
 The dataset card states, “Recordings are from a single consenting adult subject (the author).”
 
+The only participant is the author, who states consent. The source names no ethics committee. No committee approval is claimed here, because this is a self-recording by the author.
+
 ## QC Note
 
 Automated signal quality checking detected that `sub-01/ses-03/eeg/sub-01_ses-03_task-ssvep_eeg.vhdr` was 100% flatline (constant signal). It was removed in version 1.0.4, leaving the three clean sessions (`ses-01`, `ses-02`, `ses-04`).
