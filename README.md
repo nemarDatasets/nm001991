@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm001991-blue)](https://doi.org/10.82901/nemar.nm001991)
+
 # cap32-ssvep — SSVEP calibration on a 32-channel dry-electrode cap
 
 This EEG derivative contains 183 flicker epochs from three steady-state visual evoked potential (SSVEP) calibration sessions (`ses-01`, `ses-02`, `ses-04`) with one participant (session `ses-03`, 120 all-zero epochs / 240 s, was removed for being 100% flatline). The source saved 10 posterior channels from a 32-channel dry-electrode cap. The three retained recordings span 489 seconds (0.1358 hours).
